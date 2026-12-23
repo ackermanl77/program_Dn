@@ -41,8 +41,8 @@ Linux / macOS / WSL:
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt      # o bien, como paquete:
-pip install -e ".[pruebas]"          # usa pyproject.toml
+pip install -e ".[pruebas,notebook]"   # programa, pruebas y cuadernos
+# solo el programa: pip install -r requirements.txt
 ```
 
 `passagemath-graphs` es la parte de SageMath que contiene
@@ -83,8 +83,10 @@ python experimentos.py       # tiempos con 5 instancias x 3 repeticiones (unos 5
 ```
 
 `experimentos.py` guarda en `resultados/entorno_tiempos.json` las versiones y la
-máquina con que se midió. En GitHub, `.github/workflows/pruebas.yml` corre las pruebas en Linux y Windows con
-cada cambio.
+máquina con que se midió. Si la carpeta se sube a GitHub, basta copiar `ci/pruebas.yml` a
+`.github/workflows/pruebas.yml` para que GitHub corra las pruebas en Linux y Windows con
+cada cambio. (Se entrega en `ci/` porque la herramienta de copia no puede escribir carpetas
+que empiezan con punto.)
 
 ## Versiones probadas
 
