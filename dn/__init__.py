@@ -4,10 +4,10 @@ Módulos:
     bigrafica      -- representación de bigráficas y formas unitarias.
     oraculo        -- prueba algebraica independiente (positividad y determinante).
     generador      -- bigráficas aleatorias por flaciones (casos de prueba).
-    abloques       -- A-bloques y reconocimiento del tipo A (Corolario 2.13).
-    hopcroft_tarjan -- búsqueda en profundidad, lowpt y orden phi (Cap. 4).
+    abloques       -- A-bloques y reconocimiento del tipo A (Corolario 2.1.23).
+    hopcroft_tarjan -- búsqueda en profundidad, lowpt y orden phi (subsección 2.2.1).
     clasificador   -- reconocimiento del tipo D_n con bloques y árbol SPQR.
-    certificado    -- certificados verificables de la respuesta (sección 5.2).
+    certificado    -- certificados verificables de la respuesta (sección 2.2.2.2).
 """
 from .bigrafica import Bigrafica
 from .oraculo import tipo_dynkin_oraculo, es_tipo_D_oraculo

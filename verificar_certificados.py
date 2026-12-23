@@ -7,11 +7,11 @@ algoritmo 6.1 (dn/certificado.py) y se verifica con aritmética entera:
 
 * si la respuesta es «tipo D_n», una matriz P con det P = ±1 y
   P^T A_{D_n} P = A_G, construida con la demostración del teorema de pegado
-  (sección 5.2 de la tesis);
+  (sección 2.2.2.2 de la tesis);
 * si es «no», un vector x != 0 con q_G(x) <= 0, o el determinante de una forma
   positiva distinto de 4.
 
-Así el criterio de la sección 5.2 funciona como un tercer oráculo, distinto del
+Así el criterio de la sección 2.2.2.2 funciona como un tercer oráculo, distinto del
 clasificador combinatorio y del de Cholesky + determinante.
 
 Uso: python verificar_certificados.py [n_max]

@@ -5,7 +5,7 @@ número DFS, padre, número de descendientes ND, lowpt1, lowpt2, el orden phi de
 las aristas y la lista de caminos. Todos los valores lowpt y phi se expresan en
 NÚMEROS DFS, no en etiquetas de vértice; este era el error de la versión del
 notebook original, que solo funcionaba si las etiquetas coincidían con el orden
-de visita. Se usa para reproducir las tablas del Capítulo 4; la descomposición
+de visita. Se usa para reproducir las tablas de las subsecciones 2.2.1 y 2.2.2; la descomposición
 completa en componentes triconexas se obtiene con TriconnectivitySPQR de
 SageMath (implementación de Gutwenger y Mutzel 2001)."""
 from __future__ import annotations

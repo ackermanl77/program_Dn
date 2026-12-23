@@ -12,11 +12,11 @@ mantener).
 | `dn/bigrafica.py` | Bigráficas, matriz de Cartan y marco Φ(G) |
 | `dn/oraculo.py` | Oráculo algebraico exacto: D_n ⇔ positiva y det = 4 (Bareiss) |
 | `dn/generador.py` | Bigráficas aleatorias de tipo A, D, E por flaciones |
-| `dn/abloques.py` | A-bloques y prueba de tipo A (Corolario 2.13) |
-| `dn/hopcroft_tarjan.py` | DFS, lowpt1, lowpt2, orden φ y caminos (Cap. 4) |
+| `dn/abloques.py` | A-bloques y prueba de tipo A (Corolario 2.1.23) |
+| `dn/hopcroft_tarjan.py` | DFS, lowpt1, lowpt2, orden φ y caminos (Subsec. 2.2.1) |
 | `dn/inflaciones.py` | Algoritmo de inflaciones (Alg. 2.1), para comparar |
-| `dn/clasificador.py` | **Algoritmo principal**: bloques + árbol SPQR (Cap. 6) |
-| `dn/certificado.py` | Certificados verificables: matriz P con PᵀA_D P = A_G, o testigo negativo (Sec. 5.2) |
+| `dn/clasificador.py` | **Algoritmo principal**: bloques + árbol SPQR (Cap. 3) |
+| `dn/certificado.py` | Certificados verificables: matriz P con PᵀA_D P = A_G, o testigo negativo (Sec. 2.2.2.2) |
 | `dn/__main__.py` | Línea de comandos: `python -m dn archivo.txt --certificado` |
 | `dn/visual.py` | Dibujos, secuencias de pasos y animaciones |
 | `Ejemplos_DN.ipynb` | Cuaderno con ejemplos y cuatro opciones de visualización |
@@ -27,7 +27,7 @@ mantener).
 | `dn/cubico.py` | Algoritmo cúbico de Pérez, Abarca y Rivera (2018), caso simétrico, para comparar |
 | `exhaustivo_conmutacion.py` | Todas las bigráficas con n = 6 y n = 7, salvo isomorfismo y conmutación |
 | `verificar_certificados.py` | Certificados de todos los representantes con n = 4, …, 7 → `resultados/certificados.txt` |
-| `ejemplos/G2.txt` | Ejemplo de archivo de entrada (bigráfica G2 del capítulo 5) |
+| `ejemplos/G2.txt` | Ejemplo de archivo de entrada (bigráfica G2 de la subsección 2.2.2) |
 | `requirements.lock` | Versiones exactas usadas para los resultados de la tesis |
 | `negativos.py` | 10 000 casos negativos difíciles en cinco familias |
 | `experimentos.py` | Tiempos de ejecución → `resultados/tiempos.csv` (dispersas) y `resultados/tiempos_densas.csv` (densas) |

@@ -2,7 +2,7 @@
 
 Certificado positivo (la bigráfica G es de tipo D_n): una matriz entera P con
 det P = ±1 y P^T A_{D_n} P = A_G. Se construye siguiendo la demostración del
-teorema de pegado de D-núcleo (sección 5.2 de la tesis): cada vértice de G se
+teorema de pegado de D-núcleo (sección 2.2.2.2 de la tesis): cada vértice de G se
 representa por un vector ±e_a ± e_b de Z^n, la matriz W de esos vectores cumple
 W^T W = A_G y det W = ±2, y P = R^{-1} W, donde R son las raíces simples de D_n.
 
@@ -172,7 +172,7 @@ def descomponer(bg, res=None):
 # ---------------------------------------------------------------------------
 def _arbol_de_pieza(F, etiqueta):
     """Representación de una bigráfica de tipo A como bigráfica de línea de un
-    árbol (corolario de la sección 3.4): devuelve, para cada vértice, un dict
+    árbol (corolario de la sección 2.1.2.3): devuelve, para cada vértice, un dict
     coordenada -> signo, y para cada vértice que no es de corte su coordenada hoja."""
     G = F.grafica()
     bloques = [list(b) for b in nx.biconnected_components(G)]

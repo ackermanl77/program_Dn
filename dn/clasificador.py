@@ -102,7 +102,7 @@ def _funcion_estilo(nodo, estilos_virtuales):
 def _estilo_forzado(es_punteada, a, b, vertices):
     """Estilo que debe tener a-b para que un triángulo a, b, c sea impar.
 
-    En un A-bloque todo triángulo tiene 1 o 3 aristas punteadas (Lema 2.8)."""
+    En un A-bloque todo triángulo tiene 1 o 3 aristas punteadas (Lema 2.1.18)."""
     for c in vertices:
         if c not in (a, b):
             pac, pbc = es_punteada(a, c), es_punteada(b, c)
